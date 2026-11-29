@@ -1,0 +1,73 @@
+{
+  "schema_version": "soi-prospective-public-commitment-v1",
+  "target_date": "2026-11-29",
+  "public_odds_commit": "a1f12b71163780b06eb872341ee537e701cc767e",
+  "private_source_commit": "8b11c0f0cecddeea55f75568f50d2dd01142e7af",
+  "public_workflow_commit": "975e26fa13f517659aef3d6e33557408280c0180",
+  "receipt_count": 4,
+  "receipts": [
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-11-29/高知_6R_A1_m15.json",
+      "sha256": "c0e1d0adb1480ddc4368096f9f1f7db3f01ceabf14f7d226ef6ab49b83e4e473",
+      "byte_count": 80131,
+      "target_date": "2026-11-29",
+      "venue": "高知",
+      "race_no": 6,
+      "minutes_before": 15,
+      "model": "A1",
+      "model_role": "primary",
+      "fixed_at": "2026-11-29T08:35:09.081867+00:00",
+      "scheduled_off": "2026-11-29T17:50:00+09:00",
+      "source_export_commit": "a1f12b71163780b06eb872341ee537e701cc767e"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-11-29/高知_6R_B1_m15.json",
+      "sha256": "4a8e40c2a7f1ce8b97d74ebb6f2d26aa0a8b85bba1d039aa51027175fc5dc1c8",
+      "byte_count": 80130,
+      "target_date": "2026-11-29",
+      "venue": "高知",
+      "race_no": 6,
+      "minutes_before": 15,
+      "model": "B1",
+      "model_role": "primary",
+      "fixed_at": "2026-11-29T08:35:09.081867+00:00",
+      "scheduled_off": "2026-11-29T17:50:00+09:00",
+      "source_export_commit": "a1f12b71163780b06eb872341ee537e701cc767e"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-11-29/高知_6R_C1_m15.json",
+      "sha256": "5b9fce05c3226595f4d20caa0bfa0f5250dadf15f33c9c3776568ed4899272ce",
+      "byte_count": 79817,
+      "target_date": "2026-11-29",
+      "venue": "高知",
+      "race_no": 6,
+      "minutes_before": 15,
+      "model": "C1",
+      "model_role": "shadow",
+      "fixed_at": "2026-11-29T08:35:09.081867+00:00",
+      "scheduled_off": "2026-11-29T17:50:00+09:00",
+      "source_export_commit": "a1f12b71163780b06eb872341ee537e701cc767e"
+    },
+    {
+      "kind": "market_admission",
+      "schema_version": "soi-prospective-market-admission-v1",
+      "receipt_path": "market_admission/2026-11-29/高知_6R_m15.json",
+      "sha256": "519a105b5b609e80d61cd777c756dcc89968f341f70ba98c6c08aeddb41ec001",
+      "byte_count": 2547,
+      "target_date": "2026-11-29",
+      "track": "kochi",
+      "race_no": 6,
+      "minutes_before": 15,
+      "market_status": "admitted",
+      "market_evidence_admissible": true,
+      "source_export_commit": "a1f12b71163780b06eb872341ee537e701cc767e"
+    }
+  ],
+  "privacy_note": "Public file contains receipt hashes and minimal metadata only. Private SOI decision bodies are committed by hash but are not disclosed here."
+}

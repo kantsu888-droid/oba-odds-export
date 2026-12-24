@@ -1,0 +1,73 @@
+{
+  "schema_version": "soi-prospective-public-commitment-v1",
+  "target_date": "2026-12-24",
+  "public_odds_commit": "fa643da7a30d31f6cd43c5c87b7ca82bb32d7753",
+  "private_source_commit": "c4b3a42d7427be8e3b0b87218cf8165e8e92c8fb",
+  "public_workflow_commit": "975e26fa13f517659aef3d6e33557408280c0180",
+  "receipt_count": 4,
+  "receipts": [
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-24/浦和_11R_A1_m15.json",
+      "sha256": "ab4b1d10b30b074742496f40eaf98085178b09366d8d0642edbe5b142e214152",
+      "byte_count": 79971,
+      "target_date": "2026-12-24",
+      "venue": "浦和",
+      "race_no": 11,
+      "minutes_before": 15,
+      "model": "A1",
+      "model_role": "primary",
+      "fixed_at": "2026-12-24T08:20:09.536927+00:00",
+      "scheduled_off": "2026-12-24T17:35:00+09:00",
+      "source_export_commit": "fa643da7a30d31f6cd43c5c87b7ca82bb32d7753"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-24/浦和_11R_B1_m15.json",
+      "sha256": "d5cc5f300ffd5f140ca23881fb58c07155fd98eecff206d455909a936dd7443b",
+      "byte_count": 80078,
+      "target_date": "2026-12-24",
+      "venue": "浦和",
+      "race_no": 11,
+      "minutes_before": 15,
+      "model": "B1",
+      "model_role": "primary",
+      "fixed_at": "2026-12-24T08:20:09.536927+00:00",
+      "scheduled_off": "2026-12-24T17:35:00+09:00",
+      "source_export_commit": "fa643da7a30d31f6cd43c5c87b7ca82bb32d7753"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-24/浦和_11R_C1_m15.json",
+      "sha256": "9f9183faefa0e6b2770ca948d2f08ae8e64daa2ce695a729cb37554961238a25",
+      "byte_count": 79785,
+      "target_date": "2026-12-24",
+      "venue": "浦和",
+      "race_no": 11,
+      "minutes_before": 15,
+      "model": "C1",
+      "model_role": "shadow",
+      "fixed_at": "2026-12-24T08:20:09.536927+00:00",
+      "scheduled_off": "2026-12-24T17:35:00+09:00",
+      "source_export_commit": "fa643da7a30d31f6cd43c5c87b7ca82bb32d7753"
+    },
+    {
+      "kind": "market_admission",
+      "schema_version": "soi-prospective-market-admission-v1",
+      "receipt_path": "market_admission/2026-12-24/浦和_11R_m15.json",
+      "sha256": "a9c3eb10202b30056eb471394aee678f3af0ed502b89f4d0652f01f531197635",
+      "byte_count": 2751,
+      "target_date": "2026-12-24",
+      "track": "urawa",
+      "race_no": 11,
+      "minutes_before": 15,
+      "market_status": "admitted",
+      "market_evidence_admissible": true,
+      "source_export_commit": "fa643da7a30d31f6cd43c5c87b7ca82bb32d7753"
+    }
+  ],
+  "privacy_note": "Public file contains receipt hashes and minimal metadata only. Private SOI decision bodies are committed by hash but are not disclosed here."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "soi-prospective-public-commitment-v1",
+  "target_date": "2026-12-25",
+  "public_odds_commit": "92e48cbd151071d5aa3ec2098f6da5f7cff8e615",
+  "private_source_commit": "3a08bc8478d6b63f0c463560f1e1dee18b640e3f",
+  "public_workflow_commit": "975e26fa13f517659aef3d6e33557408280c0180",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "kind": "market_admission",
+      "schema_version": "soi-prospective-market-admission-v1",
+      "receipt_path": "market_admission/2026-12-25/浦和_11R_m15.json",
+      "sha256": "119aa4932ec0da055e4891af5303640b57c5de212ae16909e86f3fd9715e6a1f",
+      "byte_count": 2597,
+      "target_date": "2026-12-25",
+      "track": "urawa",
+      "race_no": 11,
+      "minutes_before": 15,
+      "market_status": "rejected",
+      "market_evidence_admissible": false,
+      "source_export_commit": "92e48cbd151071d5aa3ec2098f6da5f7cff8e615"
+    }
+  ],
+  "privacy_note": "Public file contains receipt hashes and minimal metadata only. Private SOI decision bodies are committed by hash but are not disclosed here."
+}

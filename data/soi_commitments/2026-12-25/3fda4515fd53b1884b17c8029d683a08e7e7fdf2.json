@@ -1,0 +1,73 @@
+{
+  "schema_version": "soi-prospective-public-commitment-v1",
+  "target_date": "2026-12-25",
+  "public_odds_commit": "3fda4515fd53b1884b17c8029d683a08e7e7fdf2",
+  "private_source_commit": "3a08bc8478d6b63f0c463560f1e1dee18b640e3f",
+  "public_workflow_commit": "975e26fa13f517659aef3d6e33557408280c0180",
+  "receipt_count": 4,
+  "receipts": [
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-25/大井_8R_A1_m15.json",
+      "sha256": "dafd79f4c4d8585d59da46e41f6d8214a2417b5fbe83ab1b43c3cacb97d21272",
+      "byte_count": 80131,
+      "target_date": "2026-12-25",
+      "venue": "大井",
+      "race_no": 8,
+      "minutes_before": 15,
+      "model": "A1",
+      "model_role": "primary",
+      "fixed_at": "2026-12-25T09:50:07.240062+00:00",
+      "scheduled_off": "2026-12-25T19:00:00+09:00",
+      "source_export_commit": "3fda4515fd53b1884b17c8029d683a08e7e7fdf2"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-25/大井_8R_B1_m15.json",
+      "sha256": "b21080c8a1675bcf0f3fa7e4f25102083500364127cd5606bbaf6743c5bb90fb",
+      "byte_count": 79981,
+      "target_date": "2026-12-25",
+      "venue": "大井",
+      "race_no": 8,
+      "minutes_before": 15,
+      "model": "B1",
+      "model_role": "primary",
+      "fixed_at": "2026-12-25T09:50:07.240062+00:00",
+      "scheduled_off": "2026-12-25T19:00:00+09:00",
+      "source_export_commit": "3fda4515fd53b1884b17c8029d683a08e7e7fdf2"
+    },
+    {
+      "kind": "decision",
+      "schema_version": "soi-prospective-decision-receipt-v1",
+      "receipt_path": "decisions/2026-12-25/大井_8R_C1_m15.json",
+      "sha256": "f9cf3d434b3659b33cf0f51ab75f7cf12f3e59141e27a674fe8906f0a9c729af",
+      "byte_count": 79833,
+      "target_date": "2026-12-25",
+      "venue": "大井",
+      "race_no": 8,
+      "minutes_before": 15,
+      "model": "C1",
+      "model_role": "shadow",
+      "fixed_at": "2026-12-25T09:50:07.240062+00:00",
+      "scheduled_off": "2026-12-25T19:00:00+09:00",
+      "source_export_commit": "3fda4515fd53b1884b17c8029d683a08e7e7fdf2"
+    },
+    {
+      "kind": "market_admission",
+      "schema_version": "soi-prospective-market-admission-v1",
+      "receipt_path": "market_admission/2026-12-25/大井_8R_m15.json",
+      "sha256": "8856a06de7e9829e201dcb7bb92699d01bed872f29ec0cee5074dc364b9b3c59",
+      "byte_count": 2740,
+      "target_date": "2026-12-25",
+      "track": "oi",
+      "race_no": 8,
+      "minutes_before": 15,
+      "market_status": "admitted",
+      "market_evidence_admissible": true,
+      "source_export_commit": "3fda4515fd53b1884b17c8029d683a08e7e7fdf2"
+    }
+  ],
+  "privacy_note": "Public file contains receipt hashes and minimal metadata only. Private SOI decision bodies are committed by hash but are not disclosed here."
+}
